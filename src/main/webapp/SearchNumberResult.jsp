@@ -5,8 +5,10 @@
 <head>
   <meta charset="UTF-8">
   <title>Account Details</title>
+
   <!-- Bootstrap CSS CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
   <style>
     body {
       background: #f8f9fa;
@@ -24,11 +26,15 @@
   <div class="container my-5">
     <div class="row justify-content-center">
       <div class="col-md-6">
+
         <div class="card border-primary">
+          
           <div class="card-header bg-primary text-white text-center">
             <h4>Account Details</h4>
           </div>
+
           <div class="card-body bg-white">
+            
             <table class="table table-bordered">
               <tbody>
                 <tr>
@@ -49,8 +55,17 @@
                 </tr>
               </tbody>
             </table>
+
+            <!-- ✅ Back Button -->
+            <div class="text-center mt-4">
+              <button class="btn btn-secondary px-4" onclick="history.back()">
+                ← Back
+              </button>
+            </div>
+
           </div>
         </div>
+
       </div>
     </div>
   </div>

@@ -105,7 +105,7 @@ public String transferAmount(int fromno,int tono,int amt)
 	Account obj=accRepo.findByAccno(fromno);
 	Account obj1=accRepo.findByAccno(tono);
 	
-	if(obj!=null || obj1!=null)
+	if(obj!=null && obj1!=null)
 	{
 		if(amt<=0)
 		{
